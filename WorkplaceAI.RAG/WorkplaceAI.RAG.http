@@ -1,0 +1,6 @@
+@WorkplaceAI.RAG_HostAddress = http://localhost:5222
+
+GET {{WorkplaceAI.RAG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
